@@ -1,56 +1,73 @@
-# WednesdayOS • Polywog
+# WednesdayOS
 
-Interaktywna rekonstrukcja klipu „It Is Wednesday My Dudes” autorstwa ZimoNitrome. Wszystkie okna powstają w czasie działania programu. Projekt nie emuluje procesora, sprzętu ani prawdziwego systemu Windows.
+**[Launch WednesdayOS on GitHub Pages](https://noderblade.github.io/WednesdayOS/)**
 
-## Uruchomienie
+WednesdayOS is an interactive recreation of ZimoNitrome’s *It Is Wednesday My Dudes*. The desktop, apps, and demo run in your browser. The window manager and application logic are written in C and compiled to WebAssembly.
 
-Przy otwarciu strony i po restarcie zobaczysz BIOS, ekran Polywog oraz pasek ładowania. Po około 5,8 s pojawi się aktywny pulpit z ikonami. Chór i demonstracja uruchamiają się tylko na żądanie. **Esc** pomija rozruch. Gdy przeglądarka blokuje automatyczne odtwarzanie, opcjonalny przycisk **Enable sound** włączy dźwięk od bieżącego momentu. Rozruch zawsze toczy się dalej.
+## Getting started
 
-## Wersja offline
+On startup, the BIOS messages and Polywog loading screen run for about six seconds. The desktop then appears with no windows open. Press **Esc** to skip startup. If your browser blocks autoplay, click **Enable sound** to join the soundtrack at the current position. The boot sequence continues either way.
 
-W rozpakowanej paczce lub w katalogu `build/` otwórz **WednesdayOS.html** w aktualnej przeglądarce. Plik zawiera WebAssembly, interfejs, tapetę, grafiki oraz dźwięk. Działa również bez internetu. Możesz też umieścić zawartość katalogu `dist/` na dowolnym statycznym serwerze HTTP. Pozostaw wszystkie pliki w jednym katalogu.
+The soundtrack includes a loud scream. You can adjust the volume in the system tray before starting the demo.
 
-## Obsługa
+| Action | Control |
+| --- | --- |
+| Watch the full 23-second demo | Click **Play demo** or press **F9**. |
+| Start the interactive chorus with the spoken intro | Open **Start → Programs → My Dudes** and click the frog. |
+| Jump straight to the cascading windows | Double-click **My Dudes** on the desktop, or tap once on a touchscreen. |
+| Add a frog or change its pose and color | Choose **File → New Dude** or open the **View** menu. |
+| Move, maximize, or resize a window | Drag the title bar, double-click it, or drag the bottom-right corner. |
+| Stop the demo or chorus | Press **Esc**. Click or press any key to dismiss the final blue screen. |
+| Change wallpaper, sound effects, or full-screen mode | Open **Start → Control Panel**. |
+| Open help | Press **F1**. |
 
-- **Play demo** albo **F9** uruchamia pełną sekwencję od BIOS-u. Układ 460 × 344 jest skalowany do wielkości wyświetlacza z zachowaniem proporcji. Cała sekwencja trwa około 23 sekund.
-- Kliknięcie żaby w oknie **My Dudes** rozpoczyna interaktywny chór od kwestii głosowej. Dwuklik ikony **My Dudes** na pulpicie przechodzi prosto do pierwszej kaskady. Na ekranie dotykowym wystarczy jedno stuknięcie. Możesz przesuwać, minimalizować i zamykać wyskakujące okna.
-- **Esc** zatrzymuje demonstrację lub chór i przywraca pulpit. Na końcowym niebieskim ekranie naciśnij dowolny klawisz lub kliknij ekran. Po krótkim wygaszeniu z filmu komunikat wraca i czeka na użytkownika.
-- **File → New Dude** otwiera dodatkowe okno. **View** zmienia pozę i kolor. Dwuklik tytułu maksymalizuje okno. Przeciąganie prawego dolnego narożnika zmienia rozmiar.
-- **Start → Programs** daje dostęp do programów, **F1** otwiera pomoc. W zasobniku znajdziesz głośność i zegar. Przyciski **Start → Control Panel** pozwalają zmienić tło, efekty, tryb pełnoekranowy i przywrócić ikony. Pełny ekran zależy od uprawnień przeglądarki.
-- **Pondamp 2004** odtwarza całość i osiem osobnych wycinków. W filmie słychać głośny krzyk. Warto ustawić głośność przed pokazem.
-- **wednesday.txt** automatycznie zapisuje tekst w lokalnej pamięci przeglądarki. Użyj **File → Download .txt**, by zapisać osobny plik. W **Pond Paint** można rysować, zmieniać kolory i pędzle oraz zapisać PNG.
-- **Solitaire** działa według zasad Klondike. Wskaż kartę lub stos, potem cel. Drugie kliknięcie tej samej karty wysyła ją na stos końcowy, jeśli ruch jest legalny. W **World of Frogs** używaj strzałek albo klikaj sąsiednie pola. Spacją przeczekasz turę. Dotrzyj do górnego brzegu, skacząc po liściach.
-- **Recycle Bin** zarządza skrótami do wirtualnych programów. Nawet po opróżnieniu kosza można wrócić do ustawień fabrycznych ikon przez **Control Panel → Restore shortcuts**.
+## Applications
 
-## Co pochodzi z materiału
+- **Pondamp 2004** plays the full soundtrack and eight individual clips.
+- **wednesday.txt** saves notes in your browser. Use **File → Download .txt** to export a copy.
+- **Pond Paint** lets you draw with different brushes and colors and save the result as a PNG.
+- **Solitaire** uses Klondike rules. Select a card or stack, then its destination. Select the same card twice to move it to a foundation when legal.
+- **World of Frogs** challenges you to reach the opposite bank on drifting lily pads. Use the arrow keys or click an adjacent tile. Press **Space** to wait a turn.
+- **Recycle Bin** holds deleted shortcuts. **Control Panel → Restore shortcuts** restores the defaults even after you empty the bin.
 
-Referencją jest [film w serwisie 9GAG](https://9gag.com/gag/a6DwKEq) i [publikacja ZimoNitrome](https://www.youtube.com/watch?v=Oct2xKMGOno). Oryginalną ścieżkę AAC stereo 48 kHz wyodrębniono bez rekompresji. W razie braku dekodera AAC odtwarzacz korzysta z konwersji do MP3. Krótkie efekty w trybie swobodnym generuje syntezator w WASM. Prawa do materiału źródłowego należą do jego twórców.
+Froggy Explorer serves local `frog://` pages. Frog Club Online uses scripted replies. The drives and network are simulated. Notes, icon positions, and settings persist in browser storage when available. Drawings and games last for the current session.
 
-Na podstawie nagrania odtworzono sekwencję startu, logo, pulpit, program My Dudes, ruch kursora, niebieską i czerwoną kaskadę, pomocnika „hey”, rozszerzenie ostatniego okna i ekran błędu. Grafiki żaby i łąki wygenerowano od nowa, ikony i logo narysowano wektorowo. Program nie wyświetla klatek filmu. Obraz źródłowy jest rozmyty. Część nazw, szczegóły wyglądu i kilka tekstów odtworzono w przybliżeniu.
+## Run locally
 
-Programy, których działania film nie pokazuje, są autorską interpretacją ikon. Obejmuje to m.in. InFrog, Frog Club Online, Network Swamps, Froggy Explorer, My Lily Pad, World of Frogs i Pondamp. Przeglądarka korzysta z lokalnych stron frog://, rozmówca w czacie odpowiada według skryptu, a dyski i sieć są symulowane. Aplikacje nie mają dostępu do plików systemu gospodarza. Notatka, położenie ikon i ustawienia pozostają w pamięci danego profilu przeglądarki, jeśli pozwala ona zapisywać dane. Obraz i rozgrywki pozostają w pamięci bieżącej sesji.
+The repository includes a compiled WebAssembly module. From the repository root, run `python3 -m http.server 8000 --directory dist` and open [localhost:8000](http://localhost:8000/). You can also serve the contents of `dist/` from any static web server.
 
-## GitHub Pages
+For offline use, run `python3 bundle.py` and open `build/WednesdayOS.html` directly in your browser. The file embeds the module, interface, images, and audio. The script also creates `build/WednesdayOS.zip` with the source and offline build.
 
-W repozytorium wybierz **Settings → Pages → Source → GitHub Actions**. Workflow z pliku `.github/workflows/pages.yml` kompiluje program w C, uruchamia testy modułu i publikuje zawartość katalogu `dist/` po zmianach na gałęzi `main`. Publikację można też uruchomić ręcznie w zakładce **Actions**. Ścieżki do modułu i zasobów są względne, więc projekt może działać w podkatalogu domeny.
+## Build and test
 
-## Budowanie
-
-W archiwum są gotowe pliki, więc do uruchomienia nie potrzebujesz kompilatora. Do przebudowy użyto Zig 0.14.1 z wbudowanym Clang i wasm-ld, Node.js 24 i Python 3. Uruchom w rozpakowanym katalogu
+The build uses Zig 0.14.1 with Clang and wasm-ld, Node.js 24, and Python 3.
 
 ```sh
 ./build.sh
 ```
 
-Jeżeli Zig znajduje się poza PATH, podaj jego ścieżkę w zmiennej ZIG. Wyniki to `dist/os.wasm` oraz pliki HTML i ZIP w katalogu `build/`. Polecenie `node test.mjs` testuje gotowy moduł. Polecenie `python3 bundle.py` pakuje bieżącą wersję bez rekompilacji.
+Set `ZIG` to the executable path if Zig is outside your `PATH`. The script compiles `dist/os.wasm`, runs the tests, and generates the offline files. To test the existing binary without recompiling, run `node test.mjs`.
 
-| Plik | Zakres |
+| File | Responsibility |
 | --- | --- |
-| os.c | Okna, polecenia, menu, ustawienia, synteza próbek PCM |
-| show.h | Czasy 32 okien, 8 zmian rozmiaru, BIOS, synchronizacja, chór interaktywny |
-| apps.h | Programy, system plików pulpitu, playlisty, kalendarz |
-| games.h | Pasjans, gra na stawie, bufor obrazu i algorytm rysowania |
-| dist/host.js | Siedem importów dla WASM, DOM, Web Audio, wskaźnik, klawiatura, zapis i pobieranie |
-| dist/icons.js | Wektorowe ikony i znak Polywog |
-| dist/style.css | Wygląd pulpitu i skalowanie |
+| `os.c` | Windows, commands, menus, preferences, and PCM sound synthesis |
+| `show.h` | BIOS, boot sequence, demo timing, 32 windows, eight resize steps, and the interactive chorus |
+| `apps.h` | Desktop applications, virtual folders, playlists, and calendar |
+| `games.h` | Solitaire, World of Frogs, and the drawing buffer |
+| `dist/host.js` | DOM, Web Audio, input, local storage, and downloads |
+| `dist/icons.js` | Vector icons and the Polywog logo |
+| `dist/style.css` | Desktop appearance and scaling |
 
+## Deployment
+
+The [GitHub Pages workflow](.github/workflows/pages.yml) builds and tests the project on each push to `main`, then publishes `dist/`. You can also [run the workflow manually](https://github.com/noderblade/WednesdayOS/actions/workflows/pages.yml). For a fork, select **Settings → Pages → Source → GitHub Actions**. Relative asset paths allow the site to run under a project subdirectory.
+
+## Credits and reconstruction
+
+The references are [ZimoNitrome’s video](https://www.youtube.com/watch?v=Oct2xKMGOno) and the [clip on 9GAG](https://9gag.com/gag/a6DwKEq). The original 48 kHz stereo AAC track was extracted without re-encoding. An MP3 fallback is included for browsers without AAC support. WebAssembly synthesizes the short desktop sound effects. Rights to the original material remain with its creators.
+
+The demo renders each window and cursor movement in real time, preserving the original 460 × 344 aspect ratio. The frog and meadow images were generated from scratch. The icons and logo use vector artwork. Some labels and visual details are approximate because of the source resolution. Apps whose behavior was never shown in the clip are interpretations of the desktop icons.
+
+## Contributing
+
+Use English for code, comments, test data, documentation, commit messages, issues, and pull requests.
