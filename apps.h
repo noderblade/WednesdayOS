@@ -326,7 +326,7 @@ static void app(int id) {
     case ABOUT:
         add("<div class='copy'><div class='aboutlogo'><span "
             "class='logo'></span><b>Wednesday<span>OS</span></b></div><p><b>Polywog WednesdayOS</b> &nbsp; "
-            "Version 1.0</p><p>Interactive fan recreation of <i>It Is Wednesday My Dudes</i> by ZimoNitrome. "
+            "Version 1.0</p><p>Interactive recreation of the <i>It Is Wednesday My Dudes</i> desktop. "
             "Original soundtrack from the supplied 23-second clip.</p><p>32-bit WebAssembly &nbsp; • &nbsp; "
             "WED_32 READY</p>");
         btn(A_DEMO, 0, "▶︎ Play demo");

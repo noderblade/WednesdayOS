@@ -579,7 +579,6 @@ function cue(op, a, b, c, d) {
     case 1:
       scene = a;
       for (const [i, n] of ['bios', 'boot', 'playback', 'error'].entries()) by(n).hidden = i !== a;
-      by('credit').hidden = a < 2;
       cinema.classList.toggle('finished', a === 3);
       break;
     case 2:

@@ -2,7 +2,7 @@
 
 **[Launch WednesdayOS on GitHub Pages](https://noderblade.github.io/WednesdayOS/)**
 
-WednesdayOS is an interactive recreation of ZimoNitrome’s *It Is Wednesday My Dudes*. The desktop, apps, and demo run in your browser. The window manager and application logic are written in C and compiled to WebAssembly.
+WednesdayOS recreates the desktop from the *It Is Wednesday My Dudes* demo. The desktop, apps, and demo run in your browser. The window manager and application logic are written in C and compiled to WebAssembly.
 
 ## Getting started
 
@@ -64,7 +64,7 @@ The [GitHub Pages workflow](.github/workflows/pages.yml) builds and tests the pr
 
 ## Credits and reconstruction
 
-The references are [ZimoNitrome’s video](https://www.youtube.com/watch?v=Oct2xKMGOno) and the [clip on 9GAG](https://9gag.com/gag/a6DwKEq). The original 48 kHz stereo AAC track was extracted without re-encoding. An MP3 fallback is included for browsers without AAC support. WebAssembly synthesizes the short desktop sound effects. Rights to the original material remain with its creators.
+The visual references are the [clip on 9GAG](https://9gag.com/gag/a6DwKEq) and the [video on YouTube](https://www.youtube.com/watch?v=Oct2xKMGOno). The original 48 kHz stereo AAC track was extracted without re-encoding. An MP3 fallback is included for browsers without AAC support. WebAssembly synthesizes the short desktop sound effects. Rights to the original material remain with its creators.
 
 The demo renders each window and cursor movement in real time, preserving the original 460 × 344 aspect ratio. The frog and meadow images were generated from scratch. The icons and logo use vector artwork. Some labels and visual details are approximate because of the source resolution. Apps whose behavior was never shown in the clip are interpretations of the desktop icons.
 

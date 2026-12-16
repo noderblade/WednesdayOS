@@ -1306,9 +1306,6 @@ fieldset {
 #fbar .quick button {
   padding: 1rem 5rem;
 }
-#fbar .tray {
-  visibility: hidden;
-}
 #fbar .tray button {
   font-size: 12rem;
 }
@@ -1417,20 +1414,6 @@ fieldset {
   left: 389rem;
   background: #eee;
   color: #121edd;
-}
-#credit {
-  position: absolute;
-  bottom: 3rem;
-  right: 7rem;
-  color: #fff9;
-  font:
-    bold 29rem 'Arial Narrow',
-    Arial,
-    sans-serif;
-  transform: scaleX(0.65);
-  transform-origin: right;
-  letter-spacing: 0.25rem;
-  text-shadow: 1rem 1rem 2rem #0008;
 }
 #exit {
   position: fixed;
