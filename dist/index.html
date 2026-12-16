@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000080">
+<title>WednesdayOS — Polywog</title>
+<link rel="icon" href="dude0.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="desk" class="wall0" aria-label="WednesdayOS desktop">
+  <div id="icons"></div>
+  <div id="windows"></div>
+  <footer id="bar">
+    <button class="start" data-c="7" data-v="1"><span class="logo"></span>Start</button>
+    <div class="quick">
+      <button title="Show desktop" aria-label="Show desktop" data-c="9"><i data-icon="21"></i></button>
+      <button title="Froggy Explorer" aria-label="Froggy Explorer" data-c="1" data-v="6"><i data-icon="6"></i></button>
+      <button title="Pondamp" aria-label="Pondamp" data-c="1" data-v="5"><i data-icon="5"></i></button>
+      <button title="Pond Paint" aria-label="Pond Paint" data-c="1" data-v="16"><i data-icon="16"></i></button>
+    </div>
+    <button id="demo" data-c="10" title="Play the 23-second demo with sound (F9)"><i data-icon="20"></i>Play demo</button>
+    <div class="tasks"></div>
+    <div class="tray">
+      <button id="volume" aria-label="Volume" title="Volume" data-c="7" data-v="8"><i data-icon="19"></i></button>
+      <button id="clock" title="Date and time" data-c="1" data-v="15"></button>
+    </div>
+  </footer>
+  <nav id="popup" hidden></nav>
+</main>
+<section id="cinema" hidden aria-label="WednesdayOS demo">
+  <div id="film">
+    <pre id="bios"></pre>
+    <div id="boot">
+      <div class="logo"></div>
+      <div id="company">Polywog<sup>®</sup></div>
+      <div id="brand"><b>Wednesday</b><sup>®</sup><span>OS</span></div>
+      <div id="loader"><div></div></div>
+      <div id="copyright">Copyright © Polywog Corporation</div>
+      <div id="poly">Polywog<sup>®</sup></div>
+    </div>
+    <div id="playback">
+      <div id="scene" class="wall0">
+        <div id="ficons"></div>
+        <div id="stack"></div>
+        <div id="assistant"><div>hey</div><span class="dude pic0"></span></div>
+        <div id="fbar"></div>
+      </div>
+      <svg id="cursor" viewBox="0 0 16 25" aria-hidden="true"><path d="M1 1L1 20L5.5 15.4 10 24 13.4 22 9 14H15Z" fill="white" stroke="black" stroke-width="1.2"/></svg>
+    </div>
+    <div id="error"><strong> WednesdayOS </strong><pre>Your Polywog machine has been shut down due to an attempt to
+Wednesday too much.
+Too much Wednesdaying is prohibited and can lead to actions against
+the user. Be warned.
+
+However this is just a dumb warning. If you would like to continue
+to Wednesday you can always restart your OS. Have a great day.
+Do not forget to praise lord Pepe and Dat Boi for this wonderful
+regime.
+
+              Press the 'dude' key to frog again</pre></div>
+    <div id="credit">/ZIMONITROME</div>
+  </div>
+  <button id="bootSound" hidden title="Enable startup audio"><i data-icon="19"></i> Enable sound</button>
+  <button id="exit" data-c="11" title="Return to desktop (Esc)">Exit demo &nbsp; ×</button>
+</section>
+<section id="off" hidden>
+  <button><span class="logo"></span>It is now safe to turn off your computer.<small>Click to power on</small></button>
+</section>
+<aside id="loading" aria-label="Starting WednesdayOS">_</aside>
+<script src="icons.js"></script>
+<script src="host.js"></script>
+</body>
+</html>
